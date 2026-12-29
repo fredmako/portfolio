@@ -68,7 +68,7 @@ export const projects: Project[] = [
     }
   },
   {
-    name: "Egesa Medical Clinic",
+    name: "Egesa Medical Center",
     slug: "egesamedicalclinic",
     description: "A comprehensive healthcare management system for patient management, consultations, laboratory, pharmacy, and reporting.",
     category: "Healthcare",
@@ -85,7 +85,7 @@ export const projects: Project[] = [
       "User authentication and roles"
     ],
     caseStudy: {
-      overview: "Egesa Medical Clinic is a full-featured healthcare management system designed to streamline clinic operations from patient registration to reporting.",
+      overview: "Egesa Medical Center is a full-featured healthcare management system designed to streamline clinic operations from patient registration to reporting.",
       problem: "The clinic needed a digital solution to replace paper-based records and improve efficiency in patient management, inventory, and reporting.",
       solution: "Built a comprehensive web application with modules for patients, appointments, laboratory, pharmacy, and reporting with role-based access control.",
       technicalImplementation: "React frontend with TypeScript, Supabase for authentication and real-time database, PostgreSQL for data storage, and Tailwind CSS for responsive UI.",
@@ -170,28 +170,28 @@ export const projects: Project[] = [
     }
   },
   {
-    name: "Mureke Fumusi Hub",
+    name: "Murekefu Music Hub",
     slug: "murekefumusihub",
-    description: "A music production hub and artist platform for showcasing work, booking services, and connecting with fans.",
+    description: "A choral music platform focused on music arrangements and original compositions.",
     category: "Creative Platform",
     technologies: ["React", "TypeScript", "Node.js", "MongoDB", "Tailwind CSS"],
     url: "https://murekefumusichub.studio",
     screenshots: ["/projects/mureke/homepage.png"],
     features: [
-      "Artist profiles",
-      "Music portfolio",
-      "Service booking",
+      "Choral music arrangements",
+      "Original choral compositions",
+      "Music catalogue",
       "Media gallery",
-      "Event calendar",
+      "Arrangement and composition listings",
       "Contact management"
     ],
     caseStudy: {
-      overview: "Mureke Fumusi Hub is a creative platform for music producers and artists to showcase their work and connect with clients.",
-      problem: "Music professionals needed a dedicated platform to display their portfolio, manage bookings, and connect with potential clients.",
-      solution: "Created a visually rich platform with artist profiles, media galleries, booking system, and event management.",
-      technicalImplementation: "React frontend with Node.js backend, MongoDB for flexible media metadata storage, and Tailwind CSS for custom styling.",
-      challenges: "Handling large media files efficiently. Implemented optimized image loading and lazy loading strategies.",
-      uiUx: "Dark-themed, media-focused design that puts the creative work forward with smooth animations and transitions."
+      overview: "Murekefu Music Hub is a platform for discovering and purchasing choral music arrangements and original compositions.",
+      problem: "Choirs and music directors need a clear way to discover and access choral arrangements and compositions.",
+      solution: "Created a dedicated choral music catalogue for arrangements and compositions.",
+      technicalImplementation: "A web-based catalogue and commerce experience focused on choral music content.",
+      challenges: "Organizing choral music content so directors and singers can find suitable works.",
+      uiUx: "A delivery-focused experience that keeps arrangements and compositions easy to discover."
     }
   },
   {

@@ -8,15 +8,5 @@ import Education from "@/components/Education";
 import Contact from "@/components/Contact";
 
 export default function Home() {
-  return (
-    <>
-      <Hero />
-      <About />
-      <Projects projects={projects} categories={categories} />
-      <Skills />
-      <Experience />
-      <Education />
-      <Contact />
-    </>
-  );
+  return <><Hero /><About /><Projects projects={projects} categories={categories} /><Skills /><Experience /><Education /><Contact /></>;
 }
