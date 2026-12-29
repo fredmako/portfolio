@@ -11,8 +11,8 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <Projects projects={projects} categories={categories} />
       <About />
+      <Projects projects={projects} categories={categories} />
       <Skills />
       <Experience />
       <Education />

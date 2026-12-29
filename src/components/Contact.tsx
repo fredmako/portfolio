@@ -1,128 +1,31 @@
-import React from 'react';
-
-const Contact: React.FC = () => {
+export default function Contact() {
   return (
-    <section id="contact" className="py-20 px-6 bg-gray-900 text-white">
-      <div className="max-w-4xl mx-auto">
-        <h2 className="text-4xl font-bold text-center mb-4">Get In Touch</h2>
-        <p className="text-gray-400 text-center mb-12 max-w-2xl mx-auto">
-          I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
-        </p>
-
-        <div className="grid md:grid-cols-2 gap-12">
-          {/* Contact Info */}
-          <div className="space-y-6">
-            <h3 className="text-2xl font-semibold mb-6">Contact Information</h3>
-            
-            <div className="flex items-center space-x-4">
-              <div className="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center flex-shrink-0">
-                <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                </svg>
-              </div>
-              <div>
-                <p className="text-gray-400 text-sm">Email</p>
-                <a href="mailto:fredmako@gmail.com" className="text-white hover:text-blue-400 transition-colors">
-                  fredmako@gmail.com
-                </a>
-              </div>
+    <section id="contact" className="section-shell border-t border-white/[0.06] px-5 py-24 sm:px-8 lg:px-12">
+      <div className="mx-auto max-w-7xl">
+        <div className="mb-12 max-w-2xl">
+          <span className="section-eyebrow">LET’S CONNECT</span>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">Have a project or opportunity in mind?</h2>
+          <p className="mt-4 leading-7 text-slate-400">I’m open to discussing software engineering roles, collaborations and thoughtful digital products. Reach out and let’s talk.</p>
+        </div>
+        <div className="grid gap-5 lg:grid-cols-[.9fr_1.1fr]">
+          <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-blue-950/60 to-slate-950 p-7 sm:p-9">
+            <div className="mb-7 flex h-12 w-12 items-center justify-center rounded-xl bg-blue-500/15 text-blue-300">
+              <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
             </div>
-
-            <div className="flex items-center space-x-4">
-              <div className="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center flex-shrink-0">
-                <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                </svg>
-              </div>
-              <div>
-                <p className="text-gray-400 text-sm">Phone</p>
-                <a href="tel:+254700000000" className="text-white hover:text-blue-400 transition-colors">
-                  +254 700 000 000
-                </a>
-              </div>
-            </div>
-
-            <div className="flex items-center space-x-4">
-              <div className="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center flex-shrink-0">
-                <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                </svg>
-              </div>
-              <div>
-                <p className="text-gray-400 text-sm">GitHub</p>
-                <a 
-                  href="https://github.com/Fredrickmakori" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-white hover:text-blue-400 transition-colors"
-                >
-                  github.com/Fredrickmakori
-                </a>
-              </div>
-            </div>
-
-            <div className="pt-6">
-              <a 
-                href="mailto:fredmako@gmail.com"
-                className="inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-lg transition-colors"
-              >
-                Send Me an Email
-              </a>
-            </div>
+            <p className="text-sm font-semibold text-slate-400">EMAIL ME</p>
+            <a href="mailto:fredmako@gmail.com" className="mt-2 inline-block break-all text-xl font-bold text-white transition-colors hover:text-blue-300 sm:text-2xl">fredmako@gmail.com</a>
+            <p className="mt-5 text-sm leading-6 text-slate-400">The best way to reach me for professional opportunities and project conversations.</p>
+            <a href="mailto:fredmako@gmail.com" className="mt-8 inline-flex items-center gap-2 rounded-full bg-blue-600 px-6 py-3 text-sm font-bold text-white transition hover:bg-blue-500">Send an email <span aria-hidden="true">↗</span></a>
           </div>
-
-          {/* Contact Form */}
-          <div className="bg-gray-800 p-8 rounded-xl">
-            <h3 className="text-2xl font-semibold mb-6">Send a Message</h3>
-            <form action="mailto:fredmako@gmail.com" method="post" encType="text/plain" className="space-y-4">
-              <div>
-                <label htmlFor="name" className="block text-sm font-medium text-gray-300 mb-1">
-                  Name
-                </label>
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  className="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                  placeholder="Your name"
-                />
-              </div>
-              <div>
-                <label htmlFor="email" className="block text-sm font-medium text-gray-300 mb-1">
-                  Email
-                </label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  className="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                  placeholder="your.email@example.com"
-                />
-              </div>
-              <div>
-                <label htmlFor="message" className="block text-sm font-medium text-gray-300 mb-1">
-                  Message
-                </label>
-                <textarea
-                  id="message"
-                  name="message"
-                  rows={4}
-                  className="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-none"
-                  placeholder="Your message..."
-                />
-              </div>
-              <button
-                type="submit"
-                className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-lg transition-colors"
-              >
-                Send Message
-              </button>
-            </form>
+          <div className="rounded-2xl border border-white/10 bg-[#0b1628] p-7 sm:p-9">
+            <h3 className="text-xl font-bold text-white">Find me online</h3>
+            <p className="mt-2 text-sm leading-6 text-slate-400">Explore my code and the products I’ve been building.</p>
+            <a href="https://github.com/Fredrickmakori" target="_blank" rel="noopener noreferrer" className="mt-7 flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.035] p-4 transition hover:border-blue-400/40 hover:bg-blue-500/[0.06]">
+              <span className="flex items-center gap-3"><span className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white"><svg viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.54v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.1 2.62.1 2.62.87 1.49 2.28 1.06 2.84.81.09-.63.34-1.06.62-1.31-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.62 5.23-5.11 5.5.35.3.66.88.66 1.78v2.64c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg></span><span><span className="block text-sm font-semibold text-white">GitHub</span><span className="mt-1 block text-xs text-slate-400">github.com/Fredrickmakori</span></span></span><span className="text-lg text-blue-300">↗</span>
+            </a>
           </div>
         </div>
       </div>
     </section>
   );
-};
-
-export default Contact;
+}
